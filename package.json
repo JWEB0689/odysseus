@@ -1,7 +1,7 @@
 {
   "repository": {
     "type": "git",
-    "url": "https://github.com/pewdiepie-archdaemon/odysseus.git"
+    "url": "https://github.com/jweb0689/odysseus.git"
   },
   "devDependencies": {
     "@antithesishq/bombadil": "^0.6.1"
